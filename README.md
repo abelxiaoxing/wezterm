@@ -26,6 +26,8 @@ User facing docs and guide at: <a style="font-weight: bold;" href="https://wezte
 </p>
 
 
+# 更新迁移
+此仓库已归档，配置文件不再更新，已经整合到<https://github.com/abelxiaoxing/abel_config>中
 
 # 我的WezTerm配置
 
@@ -74,7 +76,7 @@ sudo pacman -S wezterm
 
 1. 克隆本仓库到本地：
    ```bash
-   git clone <repository-url> ~/.config/wezterm
+   git clone https://github.com/abelxiaoxing/wezterm ~/.config/wezterm
    ```
    或者
    1. 下载本储存库压缩包
@@ -91,26 +93,25 @@ sudo pacman -S wezterm
 所有必需的字体文件都已包含在仓库的release中。请根据您的操作系统，按照以下步骤手动安装它们。
 
 #### Windows:
-1. 打开 `fonts` 目录。
+1. 下载releases下的字体文件。
 2. 选中所有 `.ttf` 或 `.ttc` 字体文件。
 3. 右键单击所选文件，然后选择 “安装” 或 “为所有用户安装”。
    或者，将字体文件复制到 `C:\Windows\Fonts` 目录。
 
 #### Linux:
 1. 打开终端。
-2. 将 `fonts` 目录下的所有字体文件复制到用户字体目录或系统字体目录：
+2. 将releases下载的字体文件的所有字体文件复制到用户字体目录或系统字体目录：
    ```bash
-   # 假设您已将此仓库克隆到 ~/.config/wezterm
    sudo mkdir -p /usr/local/share/fonts
-   sudo cp ~/.config/wezterm/fonts/*.ttf /usr/local/share/fonts/
-   sudo cp ~/.config/wezterm/fonts/*.ttc /usr/local/share/fonts/
+   sudo cp JetBrainsMonoNerdFontMono-Regular.ttf /usr/local/share/fonts/
+   sudo cp NotoSansCJK-Regular.ttc /usr/local/share/fonts/
 
    # 更新字体缓存
    fc-cache -fv
    ```
 
 #### macOS:
-1. 打开 `fonts` 目录。
+1. 下载releases下的字体文件。
 2. 双击每个字体文件，然后在打开的“字体册”应用中点击“安装字体”按钮。
 
 
